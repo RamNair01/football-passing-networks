@@ -1,0 +1,14 @@
+beautifulsoup4
+linearmodels
+lxml
+matplotlib
+networkx
+numpy
+pandas
+plotly
+pyfixest
+requests
+scipy
+scienceplots
+seaborn
+statsbombpy

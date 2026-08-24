@@ -1,0 +1,27 @@
+# Private thesis materials
+AGENTS.md
+*.tex
+*.bib
+/tex/
+/changes/
+/notes/
+/supervisor_feedback/
+/literature/
+/reference/
+/requirements/
+/compiled_versions/
+/tex.zip
+/06_conclusion.tex
+
+# Raw and intermediate research data
+/code/data/elo/
+/code/data/statsbomb/
+/code/data/fixtures/*.csv
+/code/data/fixtures/competitions/
+
+# Generated files and local-machine metadata
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+/outputs/
