@@ -2,11 +2,13 @@
 AGENTS.md
 *.tex
 *.bib
+*.log
 /tex/
 /changes/
 /notes/
 /supervisor_feedback/
-/literature/
+/literature/books/
+!literature/references.bib
 /reference/
 /requirements/
 /compiled_versions/
